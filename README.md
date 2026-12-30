@@ -59,11 +59,9 @@
 | 10 | الدخول بكلمة مرور خاطئة | رسالة ومسح كلمة المرور | نجح |
 | 11 | سعر ILS في 2026-12-01 ثم 2026-12-05 | 3.2482 ثم 3.2839 | 3.2482 ثم 3.2839 — نجح |
 | 12 | إضافة USD إلى ILS للمفضلة مرتين | صف واحد فقط | صف واحد — نجح |
-| 13 | تحليل ILS من 2026-12-01 إلى 2026-12-05 | 5 نقاط، وأعلى سعر 3.2904 | |
-
+| 13 | تحليل ILS من 2026-12-01 إلى 2026-12-05 | 5 نقاط، وأعلى سعر 3.2904 | 5 نقاط، وأعلى سعر 3.2904 — نجح |
 ## المصادر والمراجع
 - قراءة JSON: [JavaScriptSerializer.Deserialize](https://learn.microsoft.com/en-us/dotnet/api/system.web.script.serialization.javascriptserializer.deserialize?view=netframework-4.8.1)
 - عرض Form داخل Panel: [Form.TopLevel](https://learn.microsoft.com/en-us/dotnet/api/system.windows.forms.form.toplevel?view=netframework-4.8.1)
 - النقر المزدوج في الجدول: [DataGridView.CellDoubleClick](https://learn.microsoft.com/en-us/dotnet/api/system.windows.forms.datagridview.celldoubleclick?view=windowsdesktop-9.0)
 - الرسم البياني: [Chart Class](https://learn.microsoft.com/en-us/dotnet/api/system.windows.forms.datavisualization.charting.chart?view=netframework-4.8.1)
-- أداة الذكاء الاصطناعي Claude: المساعدة في كتابة الكود ومراجعته واختباره وإعداد التوثيق
